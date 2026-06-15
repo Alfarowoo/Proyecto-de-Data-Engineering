@@ -1,0 +1,19 @@
+# ---------------------------------------------------------------------------
+# Real-Time Crypto Sentiment Analyzer — Python Dependencies
+# ---------------------------------------------------------------------------
+# Usage:
+#   pip install -r requirements.txt
+#
+# To run the Pub/Sub producer (scripts/producer.py):
+#   pip install google-cloud-pubsub faker
+#
+# To run the Dataflow pipeline (scripts/sentiment_pipeline.py):
+#   pip install apache-beam[gcp] vaderSentiment
+#
+# The pinned versions below cover both.
+# ---------------------------------------------------------------------------
+
+apache-beam[gcp]
+vaderSentiment
+google-cloud-pubsub
+faker
